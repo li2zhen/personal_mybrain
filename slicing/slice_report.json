@@ -1,0 +1,384 @@
+[
+  {
+    "file": "A1_Brain_Pins.3mf",
+    "gcode": [
+      "Metadata/plate_1.gcode"
+    ],
+    "plates": [
+      {
+        "index": "1",
+        "extruder_type": "0",
+        "nozzle_volume_type": "0",
+        "printer_model_id": "",
+        "nozzle_diameters": "0.4",
+        "timelapse_type": "0",
+        "prediction": "916",
+        "weight": "0.67",
+        "pause_count": "0",
+        "first_layer_time": "0.000000",
+        "outside": "false",
+        "support_used": "false",
+        "label_object_enabled": "true",
+        "support_material_on_wipe_tower": "false",
+        "enable_filament_dynamic_map": "false",
+        "has_filament_switcher": "false",
+        "multi_nozzle_diameter_mode": "0",
+        "filament_maps": "1",
+        "limit_filament_maps": "0"
+      }
+    ],
+    "engine": {
+      "error_string": "Success.",
+      "layer_height": 0.1599999964237213,
+      "peak_rss_mb": 122.85546875,
+      "plate_index": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Brim": 9.343647003173828,
+            "Custom": 368.5782775878906,
+            "Flush": 25.0,
+            "Gap infill": 0.39170128107070923,
+            "Inner wall": 209.8096923828125,
+            "Outer wall": 103.34211730957031,
+            "Top surface": 2.1483864784240723,
+            "Travel": 214.3582763671875,
+            "Undefined": 197.3916473388672
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 0.668857991695404,
+              "total_used_g": 0.668857991695404
+            }
+          ],
+          "id": 1,
+          "layer_filament_change": 0,
+          "main_predication": 514.4014892578125,
+          "obj_cached_cnt": 0,
+          "objects": [
+            {
+              "bbox": {
+                "depth": 6.657686710357666,
+                "height": 12.0,
+                "width": 6.65769100189209,
+                "x": 125.35139465332031,
+                "y": 128.10130310058594,
+                "z": 0.0
+              },
+              "id": 38,
+              "name": "Brain_Pin_Print_Two.stl",
+              "triangle_count": 512
+            },
+            {
+              "bbox": {
+                "depth": 6.657693386077881,
+                "height": 12.0,
+                "width": 6.657687664031982,
+                "x": 123.99089813232422,
+                "y": 121.240966796875,
+                "z": 0.0
+              },
+              "id": 49,
+              "name": "Brain_Pin_Print_Two.stl",
+              "triangle_count": 512
+            }
+          ],
+          "times": {
+            "conflict_check_time": 2,
+            "detect_overhangs_time": 0,
+            "export_gcode_time": 192,
+            "flush_plan_time": 0,
+            "generate_support_material_time": 5,
+            "infill_generate_time": 2,
+            "infill_time": 5,
+            "ironing_time": 0,
+            "make_perimeters_time": 54,
+            "multifilament_segment_2d_time": 0,
+            "other_slice_time": 1,
+            "prepare_infill_time": 3,
+            "region_split_time": 1,
+            "skirt_brim_time": 4,
+            "slice_layers_time": 7,
+            "sliced_time": 279,
+            "sliced_time_with_cache": 196,
+            "support_detect_time": 0,
+            "support_interface_time": 0,
+            "support_normal_generate_time": 0,
+            "support_toolpath_time": 0,
+            "support_tree_generate_time": 0,
+            "toolpath_time": 12,
+            "wall_time": 46,
+            "wipe_tower_time": 2
+          },
+          "total_predication": 916.0131225585938,
+          "triangle_count": 1024,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 12.0,
+      "times": {
+        "export_3mf_time": 63,
+        "export_slicedata_time": 0,
+        "export_time": 328,
+        "import_time": 5,
+        "load_slicedata_time": 0,
+        "prepare_time": 38
+      },
+      "wall_loops": 6
+    }
+  },
+  {
+    "file": "A1_Brain_Upper.3mf",
+    "gcode": [
+      "Metadata/plate_1.gcode"
+    ],
+    "plates": [
+      {
+        "index": "1",
+        "extruder_type": "0",
+        "nozzle_volume_type": "0",
+        "printer_model_id": "",
+        "nozzle_diameters": "0.4",
+        "timelapse_type": "0",
+        "prediction": "72261",
+        "weight": "269.73",
+        "pause_count": "0",
+        "first_layer_time": "-229344712776181493418921295872.000000",
+        "outside": "false",
+        "support_used": "true",
+        "label_object_enabled": "false",
+        "support_material_on_wipe_tower": "false",
+        "enable_filament_dynamic_map": "false",
+        "has_filament_switcher": "false",
+        "multi_nozzle_diameter_mode": "0",
+        "filament_maps": "1",
+        "limit_filament_maps": "0"
+      }
+    ],
+    "engine": {
+      "error_string": "Success.",
+      "layer_height": 0.1599999964237213,
+      "peak_rss_mb": 2953.109375,
+      "plate_index": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 547.1934204101562,
+            "Bridge": 1239.872802734375,
+            "Custom": 368.0820617675781,
+            "Flush": 25.0,
+            "Gap infill": 373.1907653808594,
+            "Inner wall": 19337.9296875,
+            "Internal solid infill": 12878.2568359375,
+            "Outer wall": 12339.625,
+            "Overhang wall": 245.8679656982422,
+            "Sparse infill": 10926.7373046875,
+            "Support": 2638.154541015625,
+            "Support interface": 72.89704132080078,
+            "Top surface": 658.7876586914062,
+            "Travel": 10680.94140625,
+            "Undefined": 10664.3876953125
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 269.7315979003906,
+              "total_used_g": 269.7315979003906
+            }
+          ],
+          "id": 1,
+          "layer_filament_change": 0,
+          "main_predication": 71860.0,
+          "obj_cached_cnt": 0,
+          "objects": [
+            {
+              "bbox": {
+                "depth": 158.46685791015625,
+                "height": 58.86991500854492,
+                "width": 146.00149536132812,
+                "x": 54.98520278930664,
+                "y": 48.69551086425781,
+                "z": 0.0
+              },
+              "id": 5,
+              "name": "Brain_Upper_Flat.stl",
+              "triangle_count": 721544
+            }
+          ],
+          "times": {
+            "conflict_check_time": 0,
+            "detect_overhangs_time": 750,
+            "export_gcode_time": 20817,
+            "flush_plan_time": 0,
+            "generate_support_material_time": 25275,
+            "infill_generate_time": 24651,
+            "infill_time": 39015,
+            "ironing_time": 0,
+            "make_perimeters_time": 11156,
+            "multifilament_segment_2d_time": 0,
+            "other_slice_time": 12,
+            "prepare_infill_time": 14364,
+            "region_split_time": 5,
+            "skirt_brim_time": 150,
+            "slice_layers_time": 2461,
+            "sliced_time": 98858,
+            "sliced_time_with_cache": 20967,
+            "support_detect_time": 6788,
+            "support_interface_time": 35,
+            "support_normal_generate_time": 0,
+            "support_toolpath_time": 928,
+            "support_tree_generate_time": 17496,
+            "toolpath_time": 1499,
+            "wall_time": 8690,
+            "wipe_tower_time": 183
+          },
+          "total_predication": 72261.5234375,
+          "triangle_count": 721544,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 12.0,
+      "times": {
+        "export_3mf_time": 13190,
+        "export_slicedata_time": 0,
+        "export_time": 13568,
+        "import_time": 549,
+        "load_slicedata_time": 0,
+        "prepare_time": 651
+      },
+      "wall_loops": 3
+    }
+  },
+  {
+    "file": "A1_Brain_Lower.3mf",
+    "gcode": [
+      "Metadata/plate_1.gcode"
+    ],
+    "plates": [
+      {
+        "index": "1",
+        "extruder_type": "0",
+        "nozzle_volume_type": "0",
+        "printer_model_id": "",
+        "nozzle_diameters": "0.4",
+        "timelapse_type": "0",
+        "prediction": "117253",
+        "weight": "406.97",
+        "pause_count": "0",
+        "first_layer_time": "4616661451180518752124928.000000",
+        "outside": "false",
+        "support_used": "true",
+        "label_object_enabled": "false",
+        "support_material_on_wipe_tower": "false",
+        "enable_filament_dynamic_map": "false",
+        "has_filament_switcher": "false",
+        "multi_nozzle_diameter_mode": "0",
+        "filament_maps": "1",
+        "limit_filament_maps": "0"
+      }
+    ],
+    "engine": {
+      "error_string": "Success.",
+      "layer_height": 0.1599999964237213,
+      "peak_rss_mb": 4518.4296875,
+      "plate_index": 0,
+      "return_code": 0,
+      "sliced_plates": [
+        {
+          "feature_type_times": {
+            "Bottom surface": 551.0443115234375,
+            "Bridge": 2859.591064453125,
+            "Custom": 368.43450927734375,
+            "Flush": 25.0,
+            "Gap infill": 857.665771484375,
+            "Inner wall": 25916.83203125,
+            "Internal solid infill": 19767.61328125,
+            "Outer wall": 17447.08984375,
+            "Overhang wall": 809.4993286132812,
+            "Sparse infill": 16190.419921875,
+            "Support": 10935.4697265625,
+            "Support interface": 274.376708984375,
+            "Top surface": 1389.406494140625,
+            "Travel": 20229.513671875,
+            "Undefined": 20212.6015625
+          },
+          "filament_change_times": 0,
+          "filaments": [
+            {
+              "filament_id": "GFA00",
+              "id": 1,
+              "main_used_g": 406.96856689453125,
+              "total_used_g": 406.96856689453125
+            }
+          ],
+          "id": 1,
+          "layer_filament_change": 0,
+          "main_predication": 116851.765625,
+          "obj_cached_cnt": 0,
+          "objects": [
+            {
+              "bbox": {
+                "depth": 164.21742248535156,
+                "height": 89.80699920654297,
+                "width": 152.45846557617188,
+                "x": 51.77075958251953,
+                "y": 45.891048431396484,
+                "z": 0.0
+              },
+              "id": 5,
+              "name": "Brain_Lower_Flat.stl",
+              "triangle_count": 1028716
+            }
+          ],
+          "times": {
+            "conflict_check_time": 0,
+            "detect_overhangs_time": 1566,
+            "export_gcode_time": 34517,
+            "flush_plan_time": 0,
+            "generate_support_material_time": 112375,
+            "infill_generate_time": 37847,
+            "infill_time": 59984,
+            "ironing_time": 0,
+            "make_perimeters_time": 14426,
+            "multifilament_segment_2d_time": 0,
+            "other_slice_time": 17,
+            "prepare_infill_time": 22137,
+            "region_split_time": 12,
+            "skirt_brim_time": 143,
+            "slice_layers_time": 3320,
+            "sliced_time": 225156,
+            "sliced_time_with_cache": 34660,
+            "support_detect_time": 60108,
+            "support_interface_time": 98,
+            "support_normal_generate_time": 0,
+            "support_toolpath_time": 8559,
+            "support_tree_generate_time": 43442,
+            "toolpath_time": 1908,
+            "wall_time": 11094,
+            "wipe_tower_time": 218
+          },
+          "total_predication": 117253.2890625,
+          "triangle_count": 1028716,
+          "warning_message": ""
+        }
+      ],
+      "sparse_infill_density": 12.0,
+      "times": {
+        "export_3mf_time": 18959,
+        "export_slicedata_time": 0,
+        "export_time": 19364,
+        "import_time": 780,
+        "load_slicedata_time": 0,
+        "prepare_time": 912
+      },
+      "wall_loops": 3
+    }
+  }
+]

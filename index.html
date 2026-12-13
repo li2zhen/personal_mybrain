@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>我的大脑 · MRI 实体模型</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model-data.js"></script>
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <header class="top"><a href="#top">我的大脑</a><nav><a href="#method">建模过程</a><a href="#print">打印与装配</a><a href="#files">文件</a></nav></header>
+  <main id="top">
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <p class="kicker">个体 MRI 重建</p>
+        <h1 id="title">我的大脑</h1>
+        <p class="lead">沿着自己的脑沟与脑回，看见 MRI 如何成为一个可以拿在手里的实体。</p>
+        <dl class="metrics"><div><dt>打印比例</dt><dd>1 : 1</dd></div><div><dt>MRI 重建网格</dt><dd id="resolution">载入中</dd></div><div><dt>成品外廓</dt><dd id="size">载入中</dd></div></dl>
+        <a class="primary" href="#files">获取可打印文件</a>
+      </div>
+      <div class="viewer">
+        <div class="switches" aria-label="模型方式">
+          <button data-mode="whole" aria-pressed="true">整脑</button>
+          <button data-mode="anatomy" aria-pressed="false">解剖结构</button>
+          <button data-mode="assembly" aria-pressed="false">打印装配</button>
+        </div>
+        <div id="view" role="img" aria-label="MRI 重建的交互式三维脑模型">
+          <p id="loading" role="status">正在载入个体脑模型…</p>
+          <div id="labels" aria-hidden="true"></div>
+        </div>
+        <div class="controls">
+          <div class="views" aria-label="观察方向">
+            <button data-view="oblique">复位</button><button data-view="superior">上方</button><button data-view="right">右侧</button><button data-view="posterior">后方</button><button data-view="inferior">下方</button>
+          </div>
+          <label class="explode" id="explode-control" hidden>分离程度 <input type="range" id="explode" min="0" max="100" value="0"></label>
+        </div>
+        <p class="caption" id="caption" role="status" aria-live="polite">拖动旋转 · 滚轮缩放</p>
+      </div>
+    </section>
+    <section id="method" class="section">
+      <h2>从 MRI 到实体</h2>
+      <div class="steps">
+        <article><h3>保留皮层细节</h3><p>从 FreeSurfer 左右 pial 网格提取皮层外边界，使用原始坐标和毫米尺度。</p></article>
+        <article><h3>补齐小脑和脑干</h3><p>从 aseg 的指定标签生成独立表面。体素用 vox2ras-tkr 变换到与半球相同的坐标系。</p></article>
+        <article><h3>生成可打印体</h3><p>在 0.42 mm 三维网格合并区域，提取闭合等值面，并检查拓扑、法线和包围盒。</p></article>
+        <article><h3>验证形状</h3><p>对每侧原始 pial 抽取 18,000 个顶点测量到整脑打印表面的距离。距离反映网格处理对轮廓的影响。</p><p id="distance"></p></article>
+      </div>
+    </section>
+    <section id="print" class="section print">
+      <div><h2>切面贴床，保留外观</h2><p class="lead">上半部与下半部沿轴向切分。两个定位销对准盲孔后可把接缝闭合。拆分视图展示原位对应关系。</p><p>切面已摆到 Z=0。独立打印两半，使用同一种 PLA 和打印配置。定位销打印两件，冷却后试装再粘接。下半部仍需支撑，取支撑时沿脑沟方向小段拆除。</p><p>三盘切片合计约 53 小时、677 g PLA，包含支撑。</p></div>
+      <dl><div><dt>喷嘴</dt><dd>0.4 mm</dd></div><div><dt>层高</dt><dd>0.16 mm</dd></div><div><dt>定位销</dt><dd>Ø5 × 12 mm · 2 件</dd></div><div><dt>孔径</dt><dd>Ø5.5 mm · 每侧深 7.5 mm</dd></div></dl>
+    </section>
+    <section id="files" class="section">
+      <h2>工程文件</h2>
+      <div class="downloads">
+        <a href="../mesh/Brain_100pct.stl" download><strong>整脑 STL</strong><span>统一模型 · 等比例</span></a>
+        <a href="../mesh/Brain_Upper_Flat.stl" download><strong>上半部 STL</strong><span>切面朝下</span></a>
+        <a href="../mesh/Brain_Lower_Flat.stl" download><strong>下半部 STL</strong><span>切面朝下</span></a>
+        <a href="../mesh/Brain_Pin_Print_Two.stl" download><strong>定位销 STL</strong><span>打印两件</span></a>
+        <a href="../slicing/A1_Brain_Upper.3mf" download><strong>A1 上半部项目</strong><span>0.16 mm · PLA · 树状支撑</span></a>
+        <a href="https://github.com/li2zhen/personal_mybrain/releases/download/v1.0/A1_Brain_Lower.3mf" download><strong>A1 下半部项目</strong><span>0.16 mm · PLA · 树状支撑</span></a>
+        <a href="../slicing/A1_Brain_Pins.3mf" download><strong>A1 定位销项目</strong><span>单盘两件 · 6 道墙</span></a>
+        <a href="https://github.com/li2zhen/personal_mybrain/releases/download/v1.0/Personal_Brain.blend" download><strong>Blender 工程</strong><span>解剖分组、打印母版与装配</span></a>
+        <a href="../validation/geometry.json" download><strong>几何验收记录</strong><span>尺寸、拓扑与误差统计</span></a>
+      </div>
+    </section>
+  </main>
+  <footer>个人 MRI 衍生几何 · 网页、模型及记录均保存在本地</footer>
+</body>
+</html>

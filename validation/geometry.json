@@ -1,0 +1,127 @@
+{
+  "source_sha256": {
+    "lh.pial": "66d3e5a6c18608e2198cbea1c08a06e7afadf8ccf9b4ec0e8d8fe4fc100b59a8",
+    "rh.pial": "10ee3dcfb8c52439226e455942340d641c696c676daab6fcf8a12f067f00a8b6",
+    "aseg.mgz": "326db39a2584a89f5e4d66443d342ca23aff5702215117354eeb85d33cfc45c9",
+    "orig.mgz": "4c8293d35277d76ea2d9a57a0bef81f2e8e70082f0b957a6d6cc6566be8682d0"
+  },
+  "source_grid_mm": [
+    0.6349210143089294,
+    0.6349210143089294,
+    0.6349210143089294
+  ],
+  "source_shape": [
+    403,
+    403,
+    403
+  ],
+  "build_grid_mm": 0.42,
+  "source_faces": [
+    323378,
+    320808
+  ],
+  "whole_components_cm3": [
+    1388.80953,
+    0.032,
+    0.0238,
+    0.01321,
+    0.01311,
+    0.01302,
+    0.01028,
+    0.00985,
+    0.00909,
+    0.00817,
+    0.00681,
+    0.00658,
+    0.00648,
+    0.00614,
+    0.00606,
+    0.00589,
+    0.00562,
+    0.00528,
+    0.00506,
+    0.00503
+  ],
+  "cut_z_mm": 39.617,
+  "pin_centers_mm": [
+    [
+      18.48,
+      0.0
+    ],
+    [
+      -23.52,
+      -36.54
+    ]
+  ],
+  "single_side_clearance_mm": 0.25,
+  "source_to_whole": {
+    "left": {
+      "median_mm": 0.079,
+      "p95_mm": 1.685,
+      "max_mm": 6.854
+    },
+    "right": {
+      "median_mm": 0.085,
+      "p95_mm": 2.175,
+      "max_mm": 6.844
+    }
+  },
+  "outputs": {
+    "whole": {
+      "size_mm": [
+        152.46,
+        164.22,
+        148.68
+      ],
+      "vertices": 863409,
+      "faces": 1729638,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_cm3": 1388.623,
+      "body_count": 1,
+      "stl_vertex_adjustment_mm": 0.000136
+    },
+    "upper": {
+      "size_mm": [
+        144.06,
+        156.68,
+        58.87
+      ],
+      "vertices": 360274,
+      "faces": 721544,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_cm3": 551.586,
+      "body_count": 1,
+      "stl_vertex_adjustment_mm": 0.0
+    },
+    "lower": {
+      "size_mm": [
+        152.46,
+        164.22,
+        89.81
+      ],
+      "vertices": 513372,
+      "faces": 1028716,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_cm3": 836.325,
+      "body_count": 1,
+      "stl_vertex_adjustment_mm": 0.000136
+    },
+    "pin": {
+      "size_mm": [
+        5.0,
+        5.0,
+        12.0
+      ],
+      "vertices": 258,
+      "faces": 512,
+      "watertight": true,
+      "winding_consistent": true,
+      "volume_cm3": 0.233,
+      "body_count": 1,
+      "stl_vertex_adjustment_mm": 0.0
+    }
+  }
+}
