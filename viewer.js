@@ -31778,13 +31778,12 @@ void main() {
     inferior: [0, -1e-3, -1]
   };
   var descriptions = {
-    whole: "\u6574\u8111\u6253\u5370\u6BCD\u7248 \xB7 \u62D6\u52A8\u65CB\u8F6C\uFF0C\u6EDA\u8F6E\u7F29\u653E",
-    anatomy: "\u76AE\u5C42\u3001\u5C0F\u8111\u4E0E\u8111\u5E72\u91C7\u7528\u539F\u4F4D\u5750\u6807 \xB7 \u5206\u79BB\u540E\u663E\u793A\u7ED3\u6784\u540D\u79F0",
-    assembly: "\u6CBF\u8F74\u5411\u5207\u5206 \xB7 \u6ED1\u52A8\u67E5\u770B\u5207\u9762\u3001\u76F2\u5B54\u4E0E\u5B9A\u4F4D\u9500"
+    whole: "\u62D6\u52A8\u65CB\u8F6C\uFF0C\u6EDA\u8F6E\u7F29\u653E",
+    anatomy: "\u76AE\u5C42\u3001\u5C0F\u8111\u4E0E\u8111\u5E72",
+    assembly: "\u6CBF\u8F74\u5411\u5207\u5206"
   };
   document.querySelector("#resolution").textContent = Number(data.grid).toFixed(3) + " mm";
   document.querySelector("#size").textContent = data.size.map((n) => n.toFixed(1)).join(" \xD7 ") + " mm";
-  document.querySelector("#distance").textContent = "\u8DDD\u79BB\u7684\u7B2C 95 \u767E\u5206\u4F4D\uFF1A\u5DE6 " + data.distance.left.p95_mm.toFixed(2) + " mm\uFF0C\u53F3 " + data.distance.right.p95_mm.toFixed(2) + " mm\u3002";
   async function run() {
     const canvas = document.createElement("canvas");
     const context = canvas.getContext("webgl2", { antialias: true, alpha: true });

@@ -14,9 +14,7 @@
   <main id="top">
     <section class="hero" aria-labelledby="title">
       <div class="intro">
-        <p class="kicker">个体 MRI 重建</p>
         <h1 id="title">我的大脑</h1>
-        <p class="lead">沿着自己的脑沟与脑回，看见 MRI 如何成为一个可以拿在手里的实体。</p>
         <dl class="metrics"><div><dt>打印比例</dt><dd>1 : 1</dd></div><div><dt>MRI 重建网格</dt><dd id="resolution">载入中</dd></div><div><dt>成品外廓</dt><dd id="size">载入中</dd></div></dl>
         <a class="primary" href="#files">获取可打印文件</a>
       </div>
@@ -45,7 +43,7 @@
         <article><h3>保留皮层细节</h3><p>从 FreeSurfer 左右 pial 网格提取皮层外边界，使用原始坐标和毫米尺度。</p></article>
         <article><h3>补齐小脑和脑干</h3><p>从 aseg 的指定标签生成独立表面。体素用 vox2ras-tkr 变换到与半球相同的坐标系。</p></article>
         <article><h3>生成可打印体</h3><p>在 0.42 mm 三维网格合并区域，提取闭合等值面，并检查拓扑、法线和包围盒。</p></article>
-        <article><h3>验证形状</h3><p>对每侧原始 pial 抽取 18,000 个顶点测量到整脑打印表面的距离。距离反映网格处理对轮廓的影响。</p><p id="distance"></p></article>
+        <article><h3>验证形状</h3><p>对每侧原始 pial 抽取 18,000 个顶点测量到整脑打印表面的距离。距离反映网格处理对轮廓的影响。</p></article>
       </div>
     </section>
     <section id="print" class="section print">
@@ -55,18 +53,17 @@
     <section id="files" class="section">
       <h2>工程文件</h2>
       <div class="downloads">
-        <a href="../mesh/Brain_100pct.stl" download><strong>整脑 STL</strong><span>统一模型 · 等比例</span></a>
-        <a href="../mesh/Brain_Upper_Flat.stl" download><strong>上半部 STL</strong><span>切面朝下</span></a>
-        <a href="../mesh/Brain_Lower_Flat.stl" download><strong>下半部 STL</strong><span>切面朝下</span></a>
-        <a href="../mesh/Brain_Pin_Print_Two.stl" download><strong>定位销 STL</strong><span>打印两件</span></a>
-        <a href="../slicing/A1_Brain_Upper.3mf" download><strong>A1 上半部项目</strong><span>0.16 mm · PLA · 树状支撑</span></a>
-        <a href="https://github.com/li2zhen/personal_mybrain/releases/download/v1.0/A1_Brain_Lower.3mf" download><strong>A1 下半部项目</strong><span>0.16 mm · PLA · 树状支撑</span></a>
-        <a href="../slicing/A1_Brain_Pins.3mf" download><strong>A1 定位销项目</strong><span>单盘两件 · 6 道墙</span></a>
-        <a href="https://github.com/li2zhen/personal_mybrain/releases/download/v1.0/Personal_Brain.blend" download><strong>Blender 工程</strong><span>解剖分组、打印母版与装配</span></a>
-        <a href="../validation/geometry.json" download><strong>几何验收记录</strong><span>尺寸、拓扑与误差统计</span></a>
+        <a href="../mesh/Brain_100pct.stl" download><strong>整脑 STL</strong></a>
+        <a href="../mesh/Brain_Upper_Flat.stl" download><strong>上半部 STL</strong></a>
+        <a href="../mesh/Brain_Lower_Flat.stl" download><strong>下半部 STL</strong></a>
+        <a href="../mesh/Brain_Pin_Print_Two.stl" download><strong>定位销 STL</strong></a>
+        <a href="../slicing/A1_Brain_Upper.3mf" download><strong>A1 上半部项目</strong></a>
+        <a href="https://github.com/li2zhen/personal_mybrain/releases/download/v1.0/A1_Brain_Lower.3mf" download><strong>A1 下半部项目</strong></a>
+        <a href="../slicing/A1_Brain_Pins.3mf" download><strong>A1 定位销项目</strong></a>
+        <a href="https://github.com/li2zhen/personal_mybrain/releases/download/v1.0/Personal_Brain.blend" download><strong>Blender 工程</strong></a>
+        <a href="../validation/geometry.json" download><strong>几何验收记录</strong></a>
       </div>
     </section>
   </main>
-  <footer>个人 MRI 衍生几何 · 网页、模型及记录均保存在本地</footer>
 </body>
 </html>
